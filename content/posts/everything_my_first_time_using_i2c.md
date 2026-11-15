@@ -1,6 +1,6 @@
 +++
 date = '2026-11-01T22:11:38+08:00'
-title = 'Everything_my_first_time_using_i2c'
+title = '如何在milkv duo中使用pinpong控制i2c'
 +++
 
 ## 前期准备
