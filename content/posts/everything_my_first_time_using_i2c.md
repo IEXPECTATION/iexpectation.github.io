@@ -7,7 +7,7 @@ title = '如何在milkv duo中使用pinpong控制i2c'
 
 因为本人正在自学自制飞控，在网上下单了一个 *MPU6500* 模块，该模块同时支持 *SPI* 和 *I2C*。手头上又有一台 *Milkv Duo 256M*，就先想着用它使用 *I2C* 总线连接一下 *MPU6500*，并查看一下 *MPU6500* 实际的效果。
 
-第一步，先找到 *Milkv Duo 256M* 上的 *I2C* 总线。我用的是 GP4 和 GP5，刚好这两个 GPIO 默认的功能是 *I2C*。
+第一步，先找到 *Milkv Duo 256M* 上的 *I2C* 总线。我用的是 GP4 和 GP5，刚好这两个 GPIO 默认的功能就是 *I2C*。
 
 第二步，使用杜邦线和面包板将 *MPU6500* 和 *Milkv Duo* 连接起来。
 
@@ -53,7 +53,7 @@ print(f"WHO_AM_I: {ret}")
 ```
 from pinpong.board import Board,I2C
 
-Board("MILKV-DUO").begin()  # 初始化，选择板型和端口号，不输入端口号则�.行自动识别;Initialize,
+Board("MILKV-DUO").begin()  # 初始化;Initialize,
 
 i2c = I2C(bus_num=1) # 设置使用的 I2C 号;Specifies the I2C device number.
 
