@@ -18,7 +18,7 @@ add_test(
 )
 ```
 
-## CMkae的DSL
+## CMake的DSL
 
 ### 使用变量
 
